@@ -1,0 +1,198 @@
+[
+  {
+    "name": "Panels needed",
+    "unit": "panels",
+    "fields": [
+      {
+        "label": "Target (kWp)",
+        "default": 6.0
+      },
+      {
+        "label": "Panel (Wp)",
+        "default": 435.0
+      }
+    ],
+    "expr": "a*1000/b"
+  },
+  {
+    "name": "Roof area needed",
+    "unit": "m\u00b2",
+    "fields": [
+      {
+        "label": "Panels",
+        "default": 14.0
+      },
+      {
+        "label": "Area per panel (m\u00b2)",
+        "default": 2.1
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Yearly yield",
+    "unit": "kWh/year",
+    "fields": [
+      {
+        "label": "System (kWp)",
+        "default": 6.0
+      },
+      {
+        "label": "Sun hours factor",
+        "default": 1150.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Self-consumption value",
+    "unit": "\u20ac/year",
+    "fields": [
+      {
+        "label": "Yield (kWh)",
+        "default": 6900.0
+      },
+      {
+        "label": "Self-use (%)",
+        "default": 45.0
+      },
+      {
+        "label": "Price (\u20ac/kWh)",
+        "default": 0.32
+      }
+    ],
+    "expr": "a*b/100*c"
+  },
+  {
+    "name": "Export value",
+    "unit": "\u20ac/year",
+    "fields": [
+      {
+        "label": "Yield (kWh)",
+        "default": 6900.0
+      },
+      {
+        "label": "Exported (%)",
+        "default": 55.0
+      },
+      {
+        "label": "Feed-in (\u20ac/kWh)",
+        "default": 0.08
+      }
+    ],
+    "expr": "a*b/100*c"
+  },
+  {
+    "name": "Payback years",
+    "unit": "years",
+    "fields": [
+      {
+        "label": "System cost (\u20ac)",
+        "default": 11000.0
+      },
+      {
+        "label": "Yearly saving (\u20ac)",
+        "default": 1250.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Battery size guide",
+    "unit": "kWh",
+    "fields": [
+      {
+        "label": "Night use (kWh)",
+        "default": 6.0
+      },
+      {
+        "label": "Reserve (%)",
+        "default": 20.0
+      }
+    ],
+    "expr": "a*(1+b/100)"
+  },
+  {
+    "name": "Battery runtime",
+    "unit": "hours",
+    "fields": [
+      {
+        "label": "Battery (kWh)",
+        "default": 10.0
+      },
+      {
+        "label": "Load (kW)",
+        "default": 0.8
+      },
+      {
+        "label": "Usable (%)",
+        "default": 90.0
+      }
+    ],
+    "expr": "a*c/100/b"
+  },
+  {
+    "name": "CO2 avoided",
+    "unit": "kg/year",
+    "fields": [
+      {
+        "label": "Yield (kWh)",
+        "default": 6900.0
+      },
+      {
+        "label": "Grid kg/kWh",
+        "default": 0.35
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Inverter sizing",
+    "unit": "kW",
+    "fields": [
+      {
+        "label": "Panels (kWp)",
+        "default": 6.0
+      },
+      {
+        "label": "DC/AC ratio",
+        "default": 1.25
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Charge EV from solar",
+    "unit": "km/day",
+    "fields": [
+      {
+        "label": "Surplus (kWh/day)",
+        "default": 12.0
+      },
+      {
+        "label": "Car kWh/100km",
+        "default": 16.0
+      }
+    ],
+    "expr": "a/b*100"
+  },
+  {
+    "name": "Degradation output",
+    "unit": "kWh in year N",
+    "fields": [
+      {
+        "label": "Yield now (kWh)",
+        "default": 6900.0
+      },
+      {
+        "label": "Degradation (%/year)",
+        "default": 0.5
+      },
+      {
+        "label": "Years",
+        "default": 15.0
+      }
+    ],
+    "expr": "a*(1-b/100)**c"
+  }
+]
